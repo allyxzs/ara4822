@@ -1,0 +1,33 @@
+{
+ "n": 4822,
+ "name": "Textile Dyeing Chronicler",
+ "function": "textile dyeing chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#ffd670",
+ "layout": "vitrine",
+ "port": 48220,
+ "defaults": [
+  32.0,
+  8.0,
+  3.0,
+  10.0
+ ],
+ "result": [
+  24.0,
+  2.4,
+  32.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (dye baths)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 44 h64 l-8 52 H36 Z\" fill=\"none\" stroke=\"#ffd670\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M28 62 q16 -10 32 0 q16 10 32 0\" fill=\"none\" stroke=\"#ffd670\" stroke-width=\"5\"/><circle cx=\"48\" cy=\"32\" r=\"5\" fill=\"#ffd670\"/><circle cx=\"70\" cy=\"24\" r=\"4\" fill=\"#ffd670\"/></svg>"
+}
